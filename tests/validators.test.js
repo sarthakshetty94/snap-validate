@@ -736,9 +736,9 @@ describe('Snap Validate Tests', () => {
     });
 
     test('should report an unknown country instead of checking as US', () => {
-      const result = validators.zipCode('12345', 'fr').validate();
+      const result = validators.zipCode('12345', 'zz').validate();
       expect(result.isValid).toBe(false);
-      expect(result.errors).toEqual(['Unsupported country code: fr']);
+      expect(result.errors).toEqual(['Unsupported country code: zz']);
     });
 
     test('should accept country codes in any case', () => {
@@ -761,7 +761,7 @@ describe('Snap Validate Tests', () => {
     });
 
     test('should report only "required" for an empty zip with an unknown country', () => {
-      expect(validators.zipCode('', 'fr').validate().errors).toEqual([
+      expect(validators.zipCode('', 'zz').validate().errors).toEqual([
         'Zip code is required'
       ]);
     });
