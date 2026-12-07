@@ -57,6 +57,16 @@ const PRESETS = {
     build: (value) => validators.email(value),
     call: () => ['email', []]
   },
+  uuid: {
+    label: 'UUID',
+    idle: 'Type a UUID, or try an example.',
+    samples: () => [
+      '123e4567-e89b-42d3-a456-426614174000',
+      'not-a-uuid'
+    ],
+    build: (value) => validators.uuid(value),
+    call: () => ['uuid', []]
+  },
   phone: {
     label: 'Phone number',
     idle: 'Type a phone number, or try an example.',
