@@ -771,6 +771,23 @@ describe('Snap Validate Tests', () => {
       expect(result.isValid).toBe(false);
       expect(result.errors).toContain('Zip code is required');
     });
+
+    test('should validate French postcode', () => {
+      const result = validators.zipCode('75008', 'fr').validate();
+      expect(result.isValid).toBe(true);
+    });
+
+    test('should reject French postcode with 4 digits', () => {
+      const result = validators.zipCode('7500', 'fr').validate();
+      expect(result.isValid).toBe(false);
+      expect(result.errors).toContain('Invalid zip code format');
+    });
+
+    test('should reject French postcode with 6 digits', () => {
+      const result = validators.zipCode('750080', 'fr').validate();
+      expect(result.isValid).toBe(false);
+      expect(result.errors).toContain('Invalid zip code format');
+    });
   });
 
   describe('UUID Validation', () => {

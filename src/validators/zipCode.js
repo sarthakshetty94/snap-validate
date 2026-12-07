@@ -7,7 +7,8 @@ const zipRegex = {
   uk: /^[A-Z]{1,2}\d[A-Z\d]? ?\d[A-Z]{2}$/i,
   de: /^\d{5}$/,
   in: /^[1-9]\d{5}$/,
-  au: /^\d{4}$/
+  au: /^\d{4}$/,
+  fr: /^\d{5}$/
 };
 
 const zipCode = (value, country = 'us') => {

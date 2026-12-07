@@ -38,7 +38,8 @@ const postcodeSamples = {
   uk: ['SW1A 1AA', 'SW1A'],
   de: ['10115', '1011'],
   in: ['110001', '012345'],
-  au: ['0800', '08000']
+  au: ['0800', '08000'],
+  fr: ['75008', '7500']
 };
 
 const passwordDefaults = {
@@ -107,7 +108,8 @@ const PRESETS = {
           ['ca', 'Canada'],
           ['de', 'Germany'],
           ['in', 'India'],
-          ['au', 'Australia']
+          ['au', 'Australia'],
+          ['fr', 'France']
         ]
       }
     ],

@@ -325,6 +325,9 @@ validators.zipCode('110001', 'in').validate();
 
 // Australian postcode (leading zeros are valid)
 validators.zipCode('0800', 'au').validate();
+
+// French postcode
+validators.zipCode('75008', 'fr').validate();
 ```
 
 Country codes work in any case (`'in'` or `'IN'`). An unsupported code fails with `Unsupported country code: fr` rather than being checked against another country's format. The same applies to `phone()` formats.
